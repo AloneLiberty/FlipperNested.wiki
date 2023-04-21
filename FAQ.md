@@ -48,7 +48,7 @@ A: Create issue **with label "Question"** or use [discussions](https://github.co
 
 Q: What is being done at the moment and what are the plans?
 
-A: Check TODO.md. 
+A: Check [TODO.md](https://github.com/AloneLiberty/FlipperNested/blob/dev/TODO.md). 
 
 Q: When darkside/hardnested attacks?
 
