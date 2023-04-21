@@ -1,4 +1,4 @@
-Let me clarify right away, not all tags can be recovered with this application (tag = your card / keychain). 
+Let me clarify right away, not all tags can be recovered with this application (tag = your card / fob). 
 
 It is necessary to have **at least 1 key**, without this you can't (you can use Detect Reader to get it). It is desirable to read [FAQ](https://github.com/AloneLiberty/FlipperNested/wiki/FAQ).
 
