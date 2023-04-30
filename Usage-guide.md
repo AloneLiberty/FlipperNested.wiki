@@ -20,11 +20,11 @@ Install [compiled application](https://flipc.org/AloneLiberty/FlipperNested?bran
 
 5. Let's break down what can happen during calibration:
 
-First: **PRNG not predictable**.
+First: **Static encrypted nonce**.
 
 ![image](https://user-images.githubusercontent.com/111039319/233660998-a7c96201-ec3e-4585-a9d1-f85d790b2657.png)
 
-Alas, this tag requires a **Hard Nested Attack** which has not been implemented yet. There's nothing you can do about it, it's just bad luck.
+Alas, you can't recover keys from this tag. There's nothing you can do about it, it's just bad luck.
 
 Second: **Calibration will take more time**
 
@@ -46,7 +46,7 @@ If you do it on Windows, I suggest that you choose "Add Python to PATH", it will
 
 Depending on how Python is installed:
 
-`python -m pip install FlipperNested'
+`python -m pip install FlipperNested`
 
 Or, if the python on your system is called python3:
 
