@@ -1,10 +1,12 @@
 Q: What is that?
 
-A: This app implements nested and static nested attacks (nonces collection part)
+A: This app implements Nested/Staitc Nested/Hard Nested attacks (nonces collection part)
 
 Q: Why can't I recover keys on Flipper Zero itself?
 
 A: In fact, you can. There is already an implementation of https://github.com/noproto/FlipperMfkey, and although the author has done a great job with optimization, for a nested attack it would just take a huge amount of time (~~2 hours in worst case for 1 key in regular~~ 30 minutes for 1 key, days in worst case for 1 key in delay + PRNG prediction). Maybe in a great future we will be able to know the exact PRNG value and then we can fit ourselves into these 30 minues. So it's all down to my lack of knowledge of the low-level NFC protocol/Flipper Zero itself.
+
+Hard Nested - too much computation resources needed.
 
 Q: I don't have keys, how I can read tag?
 
@@ -50,8 +52,6 @@ Q: What is being done at the moment and what are the plans?
 
 A: Check [TODO.md](https://github.com/AloneLiberty/FlipperNested/blob/dev/TODO.md). 
 
-Q: When darkside/hardnested attacks?
+Q: When darkside attack?
 
-A: Hardnested attack is planned, I recovered keys successfully. I can't tell exact time when it will be finished, probably end of April.
-
-Darkside requires accurate PRNG prediction that we can't implement yet (Nested way probably won't work). Maybe I missed something...
+A: Darkside requires accurate PRNG prediction that we can't implement yet (Nested way probably won't work). Maybe I missed something...
