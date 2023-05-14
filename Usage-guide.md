@@ -42,7 +42,7 @@ You are lucky, the tag is vulnerable and authorization attempts are being collec
 
 6. Install the script to recover the keys on the PC. We need [Python 3](https://www.python.org/downloads/) installed (64 bit, version 3.8 or higher).
 
-If you do it on Windows, I suggest that you choose "Add Python to PATH", it will be much less of a problem.
+If you do it on Windows, I suggest that you choose "Add Python to PATH", it will give you less problems later.
 
 :point_right: You should run commands directly in terminal, not into Python interpreter (where input starts with >>>)!
 
