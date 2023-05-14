@@ -2,7 +2,7 @@ Let me clarify right away, not all tags can be recovered with this application (
 
 It is necessary to have **at least 1 key**, without this you can't (you can use Detect Reader to get it). It is desirable to read [FAQ](https://github.com/AloneLiberty/FlipperNested/wiki/FAQ).
 
-Install [compiled application](https://flipc.org/AloneLiberty/FlipperNested?branch=dev), or compile it from sources yourself. There are a lot of installation guides on the Internet. You will also need a PC with **Linux/macOS/Windows**.
+Install [compiled application](https://flipc.org/AloneLiberty/FlipperNested?branch=dev), or compile it from sources yourself. You can install app via FlipC (**Install** button), or put .fap into _/ext/apps/nfc/_ folder (SD card). You will also need a PC with **Linux/macOS/Windows**.
 
 1. Scan your tag and find at least 1 key. 
 
@@ -44,7 +44,9 @@ You are lucky, the tag is vulnerable and authorization attempts are being collec
 
 If you do it on Windows, I suggest that you choose "Add Python to PATH", it will be much less of a problem.
 
-Depending on how Python is installed:
+:point_right: You should run commands directly in terminal, not into Python interpreter (where input starts with >>>)!
+
+Run in terminal, depends on how Python is installed:
 
 `python -m pip install FlipperNested`
 
