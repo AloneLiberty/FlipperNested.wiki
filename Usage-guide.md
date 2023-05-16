@@ -66,7 +66,7 @@ Run `FlipperNested` (either `python -m FlipperNested` or `py -m FlipperNested`) 
 
 8. Key recovery. The script will go through all the files (you can collect from several tags at once, you don't have to look for keys every time after collecting them) and start looking for keys. 
 
-At start it may ask **Please select depth of check**. I advise to choose only option 3, it is better to wait longer (if your PC allows of course). If you want to monitor the key recovery process in this case, you can add an argument **--progress**: `FlipperNested --progress'. 
+At start it may ask **Please select depth of check**. I advise to choose only option 3, it is better to wait longer (if your PC allows of course). If you want to monitor the key recovery process in this case, you can add an argument **--progress**: `FlipperNested --progress`. 
 
 Magic happens ... keys from the tag are found. This can take a very long time. So we make tea, drink and watch. As the script worked, back to Flipper Zero (you shouldn't disconnect it whole time).
 
@@ -74,6 +74,6 @@ Magic happens ... keys from the tag are found. This can take a very long time. S
 
 ![image](https://user-images.githubusercontent.com/111039319/233662350-f3219a04-fae3-4825-a806-6fc4e5ed6619.png)
 
-Go to the main application menu and run **Check found keys**. Attach the tag you are searching for. The check of potential keys will start, the application will write the correct keys to the user's dictionary and show how many new keys have been added.
+Go to the main application menu and run **Check found keys**. Attach the tag you are searching for. The check of potential keys will start, the application will write the correct keys to the user dictionary and show how many new keys have been added.
 
 11. Scan the tag again (through the NFC app). You can safely skip the system dictionary (_if you ran it before_). If not all the keys were found, run the **Nested** attack again. 
